@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101713">
+<meta name="description" content="NOVA STUDIO: diseño y desarrollo web para empresas.">
+<title>NOVA STUDIO | Diseño Web</title>
+<style>
+:root {
+  --bg:#101713;
+  --panel:#19251f;
+  --green:#b9e5d1;
+  --white:#f1f5f2;
+  --muted:#a5b4aa;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:var(--bg);color:var(--white);
+ font-family:Arial,sans-serif;line-height:1.6;
+}
+a{text-decoration:none;color:inherit}
+.container{width:min(1100px,90%);margin:auto}
+header{
+ position:sticky;top:0;background:#101713ed;
+ backdrop-filter:blur(12px);border-bottom:1px solid #ffffff16;
+ z-index:5;
+}
+nav{height:75px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:21px;font-weight:800;letter-spacing:3px}
+.logo span{color:var(--green)}
+.links{display:flex;gap:25px;color:var(--muted);font-size:14px}
+.links a:hover{color:var(--green)}
+.btn{
+ display:inline-block;padding:13px 21px;border-radius:30px;
+ background:var(--green);color:#101713;font-weight:bold;
+}
+.hero{
+ min-height:590px;display:flex;align-items:center;
+ padding:85px 0;
+ background:radial-gradient(ellipse at 80% 30%,#294535 0,transparent 45%);
+}
+.tag{color:var(--green);letter-spacing:3px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(43px,7vw,76px);line-height:1.08;letter-spacing:-3px;margin:20px 0}
+h1 span{color:var(--green)}
+.hero p{max-width:580px;color:var(--muted);font-size:18px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.outline{border:1px solid #ffffff35;padding:12px 20px;border-radius:30px}
+section{padding:85px 0}
+.heading{max-width:650px;margin-bottom:38px}
+.heading h2{font-size:clamp(30px,5vw,45px);line-height:1.15;margin:12px 0}
+.heading p,.card p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{
+ background:var(--panel);border:1px solid #ffffff15;
+ border-radius:20px;padding:27px;
+}
+.symbol{font-size:28px;color:var(--green)}
+.card h3{margin:15px 0 5px}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.project{
+ min-height:210px;padding:28px;border-radius:20px;
+ background:linear-gradient(135deg,#294535,#17251d);
+ display:flex;flex-direction:column;justify-content:flex-end;
+}
+.project:nth-child(2){background:linear-gradient(135deg,#35423b,#202b25)}
+.project small{color:var(--green)}
+.project h3{font-size:25px;margin:5px 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{border-top:1px solid #ffffff30;padding-top:18px}
+.step b{color:var(--green)}
+.step p{font-size:14px;color:var(--muted)}
+.contact{
+ background:var(--panel);padding:40px;border-radius:24px;
+ border:1px solid #ffffff18;
+}
+footer{padding:35px 0;border-top:1px solid #ffffff18;color:var(--muted);font-size:13px}
+@media(max-width:700px){
+ .links{display:none}
+ .grid{grid-template-columns:1fr}
+ .projects{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ .hero{min-height:510px}
+ section{padding:65px 0}
+ .contact{padding:25px}
+}
+</style>
+</head>
+<body>
+<header>
+ <nav class="container">
+  <a class="logo" href="#inicio">NOVA<span>.</span></a>
+  <div class="links">
+   <a href="#servicios">Servicios</a>
+   <a href="#proyectos">Proyectos</a>
+   <a href="#proceso">Proceso</a>
+  </div>
+  <a class="btn" href="#contacto">Contactar ↗</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="container">
+  <div class="tag">DISEÑO & DESARROLLO WEB</div>
+  <h1>Tu negocio merece<br>una web <span>extraordinaria.</span></h1>
+  <p>Creamos experiencias digitales modernas para empresas que quieren crecer, destacar y conectar con sus clientes.</p>
+  <div class="actions">
+   <a class="btn" href="#contacto">Comenzar un proyecto ↗</a>
+   <a class="outline" href="#servicios">Descubrir servicios</a>
+  </div>
+ </div>
+</section>
+
+<section id="servicios">
+ <div class="container">
+  <div class="heading">
+   <div class="tag">NUESTROS SERVICIOS</div>
+   <h2>Tecnología con propósito.</h2>
+   <p>Soluciones digitales creadas para comunicar mejor tu marca.</p>
+  </div>
+  <div class="grid">
+   <article class="card">
+    <div class="symbol">⌘</div>
+    <h3>Web empresarial</h3>
+    <p>Presentamos tu empresa, tus servicios y tu propuesta de valor con una página profesional.</p>
+   </article>
+   <article class="card">
+    <div class="symbol">✳</div>
+    <h3>Landing pages</h3>
+    <p>Páginas enfocadas en presentar productos, servicios y facilitar el contacto.</p>
+   </article>
+   <article class="card">
+    <div class="symbol">◇</div>
+    <h3>Diseño personalizado</h3>
+    <p>Diseños adaptados a la identidad, necesidades y objetivos de cada negocio.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="proyectos">
+ <div class="container">
+  <div class="heading">
+   <div class="tag">PORTAFOLIO</div>
+   <h2>Ideas que toman forma.</h2>
+   <p>Conceptos de demostración de las experiencias que podemos desarrollar.</p>
+  </div>
+  <div class="projects">
+   <article class="project">
+    <small>CONCEPTO 01</small>
+    <h3>Estudio creativo</h3>
+    <p>Una identidad digital elegante y minimalista.</p>
+   </article>
+   <article class="project">
+    <small>CONCEPTO 02</small>
+    <h3>Marca natural</h3>
+    <p>Una experiencia cercana, moderna y sencilla.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="proceso">
+ <div class="container">
+  <div class="heading">
+   <div class="tag">NUESTRO MÉTODO</div>
+   <h2>De una idea a una página real.</h2>
+  </div>
+  <div class="steps">
+   <div class="step"><b>01 / IDEA</b><h3>Escuchamos</h3><p>Conocemos tu negocio y tus objetivos.</p></div>
+   <div class="step"><b>02 / PLAN</b><h3>Organizamos</h3><p>Definimos estructura y propuesta.</p></div>
+   <div class="step"><b>03 / DISEÑO</b><h3>Construimos</h3><p>Diseñamos y desarrollamos tu web.</p></div>
+   <div class="step"><b>04 / LANZAMIENTO</b><h3>Publicamos</h3><p>Revisamos y preparamos la entrega.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="contacto">
+ <div class="container">
+  <div class="contact">
+   <div class="tag">HABLEMOS</div>
+   <h2>Tu próximo proyecto empieza aquí.</h2>
+   <p style="color:#a5b4aa">¿Tenés una empresa o una idea? Escribinos y conversemos sobre tu próxima página web.</p>
+   <a class="btn" href="mailto:contacto@novastudio.com?subject=Consulta%20web">Consultar por correo ↗</a>
+   <p style="font-size:12px;color:#a5b4aa">Reemplazaremos este correo por nuestra dirección comercial cuando la creemos.</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <strong>NOVA STUDIO</strong>
+  <p>Diseño y desarrollo web · Argentina</p>
+  <p>© 2026 NOVA STUDIO. Todos los derechos reservados.</p>
+ </div>
+</footer>
+</body>
+</html>
